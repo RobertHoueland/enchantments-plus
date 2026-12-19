@@ -58,7 +58,7 @@ public final class EnchantmentsPlusConfigScreen {
         // Cloth Config shows disabled scroll arrows, hide them
         for (var child : configScreen.children()) {
             if (child instanceof AbstractWidget widget && widget.getY() == 44 && widget.getWidth() == 12) {
-                widget.visible = false;
+                widget.setVisible(false);
             }
         }
     }

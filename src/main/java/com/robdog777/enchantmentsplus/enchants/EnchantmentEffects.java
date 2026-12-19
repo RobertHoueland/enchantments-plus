@@ -8,7 +8,6 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.BlockTags;
-import net.minecraft.util.Mth;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
@@ -57,7 +56,7 @@ public record EnchantmentEffects(String action) implements EnchantmentEntityEffe
 
         for (int i = 0; i < 16; i++) {
             double x = user.getX() + (user.getRandom().nextDouble() - 0.5) * 16.0;
-            double y = Mth.clamp(user.getY() + user.getRandom().nextInt(16) - 8,
+            double y = Math.clamp(user.getY() + user.getRandom().nextInt(16) - 8,
                     world.getMinY(), world.getMinY() + world.getLogicalHeight() - 1);
             double z = user.getZ() + (user.getRandom().nextDouble() - 0.5) * 16.0;
             if (user.isPassenger()) {
